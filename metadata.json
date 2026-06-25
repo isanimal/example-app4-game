@@ -1,0 +1,6 @@
+{
+  "name": "Super Clone Bros",
+  "description": "A classic platformer game inspired by Super Mario Bros with responsive controls and custom physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
